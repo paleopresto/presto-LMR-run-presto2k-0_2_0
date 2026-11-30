@@ -1,0 +1,34 @@
+{
+  "title": "Presto2k-DA: Last Millennium Reanalysis reconstruction of Common Era temperature from the Presto2k compilation (version 0.3.0)",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "McKay, Nicholas P.",
+      "affiliation": "School of Earth and Sustainability, Northern Arizona University"
+    },
+    {
+      "name": "Edge, David C.",
+      "affiliation": "School of Earth and Sustainability, Northern Arizona University"
+    },
+    {
+      "name": "Zhu, Feng",
+      "affiliation": "NSF National Center for Atmospheric Research"
+    },
+    {
+      "name": "Emile-Geay, Julien",
+      "affiliation": "Department of Earth Sciences, University of Southern California"
+    },
+    {
+      "name": "Erb, Michael P.",
+      "affiliation": "Department of Geological and Environmental Sciences, Appalachian State University"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "description": "<p>Presto2k-DA, a reconstruction of Common Era surface temperature fields and global mean surface temperature with the offline data assimilation of the Last Millennium Reanalysis (LMR), run on the Presto platform from version 0.3.0 of the Presto2k compilation (LiPDverse export 2026-11-17b). The repository holds the configuration, the containerized workflow and the outputs, and reproduces the reconstruction.</p><p>The reconstruction outputs are released under CC BY 4.0; the code is under the repository's MIT license. These files accompany McKay et al., Presto: open, interactive and reproducible paleoclimate reconstructions (submitted to Climate of the Past).</p>",
+  "keywords": [
+    "paleoclimate",
+    "reconstruction",
+    "Presto",
+    "LiPDverse"
+  ]
+}
